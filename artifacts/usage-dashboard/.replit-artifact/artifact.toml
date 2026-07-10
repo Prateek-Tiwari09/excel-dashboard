@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Product Usage Excel Dashboard"
+version = "1.0.0"
+id = "artifacts/usage-dashboard"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18502
+
+[services.development]
+run = "pnpm --filter @workspace/usage-dashboard run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/usage-dashboard", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/usage-dashboard/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18502"
+BASE_PATH = "/"
