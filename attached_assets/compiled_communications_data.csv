@@ -1,0 +1,28 @@
+Bank/Entity,Channel/UseCase,Month,Metric,Value
+ICICI,Email,April,Count,61606258
+ICICI,Email,May,Count,52551737
+ICICI,Email,June,Count,52152049
+ICICI,SMS,April,Count,3372611
+ICICI,SMS,May,Count,1923073
+ICICI,SMS,June,Count,1591140
+HDFC Bank,Credit Card,April,Total Communications,19800000
+HDFC Bank,Credit Card,April,Orchestration,71000
+HDFC Bank,Credit Card,May,Total Communications,19800000
+HDFC Bank,Credit Card,May,Orchestration,336000
+HDFC Bank,Credit Card,June,Total Communications,19800000
+HDFC Bank,Credit Card,June,Orchestration,479000
+SBI Life,WhatsApp,Apr-Jun,Count,30055855
+SBI Life,SMS,Apr-Jun,Count,9428901
+SBI Life,Email,Apr-Jun,Count,7196000
+HLI,Total Communications,April,Count,14666692
+HLI,Total Communications,May,Count,18234842
+HLI,Total Communications,June,Count,29152815
+IFL,Total Communications,April,Count,1367483
+IFL,Total Communications,May,Count,3084468
+IFL,Total Communications,June,Count,2099251
+BOB,Total Communications,April,Count,1762277
+BOB,Total Communications,May,Count,1764136
+BOB,Total Communications,June,Count,1725698
+Niva BUPA,Total Communications,April,Count,215415
+Niva BUPA,Total Communications,May,Count,254739
+Niva BUPA,Total Communications,June,Count,282863

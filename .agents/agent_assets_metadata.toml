@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "PM-nh_jXMRsV3mmP-xzQO"
+uri = "file://attached_assets/compiled_communications_data.csv"
+type = "table"
+title = "Compiled communications data (CSV)"
